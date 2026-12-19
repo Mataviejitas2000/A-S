@@ -1,0 +1,158 @@
+:root {
+  --noche: #14122b;
+  --rosa: #ff8fbe;
+  --rojo: #d92d4a;
+  --luna: #ffd84d;
+  --nube: #fff4f9;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+body {
+  margin: 0;
+  background: var(--noche);
+  color: var(--nube);
+  font: 18px/1.6 Fredoka, system-ui, sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Cielo de estrellas */
+#cielo {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+#cielo i {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--nube);
+  animation: t 3s infinite alternate;
+}
+@keyframes t { to { opacity: .15; } }
+
+main {
+  position: relative;
+  max-width: 760px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+section { padding: 64px 0; }
+
+header {
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1, h2 {
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+h1 { font-size: clamp(2.6rem, 11vw, 5rem); color: var(--rosa); }
+h2 { font-size: clamp(1.7rem, 6vw, 2.4rem); color: var(--luna); }
+
+p { max-width: 34em; margin: 0 auto 16px; }
+
+.luna {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  box-shadow: -24px 14px 0 0 var(--luna);
+  margin: 0 0 30px 30px;
+}
+
+/* Botones */
+button {
+  font: 600 1.05rem Fredoka, sans-serif;
+  border: 0;
+  border-radius: 99px;
+  padding: 14px 26px;
+  margin: 8px;
+  background: var(--rosa);
+  color: var(--noche);
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 3px solid var(--luna);
+  outline-offset: 3px;
+}
+
+/* Fotos tipo polaroid */
+.g {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+  margin-top: 28px;
+}
+figure {
+  margin: 0;
+  width: min(300px, 82vw);
+  background: var(--nube);
+  color: var(--noche);
+  padding: 10px 10px 6px;
+  border-radius: 6px;
+  transform: rotate(var(--r));
+  box-shadow: 0 12px 30px #0008;
+}
+figure img, figure video { width: 100%; display: block; }
+figcaption {
+  font: 600 1.4rem/1.2 Caveat, cursive;
+  padding: 8px 0;
+}
+
+/* Historia */
+ol {
+  list-style: none;
+  padding: 0 0 0 24px;
+  border-left: 3px dotted var(--rosa);
+  text-align: left;
+  max-width: 460px;
+  margin: auto;
+}
+li { margin: 0 0 24px; }
+li b { color: var(--rosa); display: block; }
+
+/* Juego de los gatos */
+#gatos button {
+  background: #ffffff18;
+  font-size: 2rem;
+  padding: 8px 12px;
+}
+.nota { min-height: 2em; color: var(--luna); }
+
+/* Pregunta final */
+#final { display: none; }
+.q { font-size: clamp(1.3rem, 5vw, 1.8rem); }
+.si { background: var(--rojo); color: #fff; }
+
+/* Lluvia de figuritas al decir que sí */
+.cae {
+  position: fixed;
+  top: -40px;
+  font-size: 26px;
+  pointer-events: none;
+  animation: c 4s linear forwards;
+}
+@keyframes c { to { transform: translateY(110vh) rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
