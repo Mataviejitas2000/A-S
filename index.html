@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sharlot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="cielo"></div>
+
+  <main>
+
+    <header>
+      <div class="luna"></div>
+      <h1>Hola, Anastasia 🦖🦕</h1>
+      <p>Sharlot, esta noche encendí un cielo entero para contarte algo. Atentamente, tu Alejomataviejitas 🦇</p>
+      <button onclick="ir('historia')">Abrir nuestro cielo</button>
+    </header>
+
+    <div class="g">
+      <figure style="--r:-2deg">
+        <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688808035_image.png" alt="tú y yo, versión peluda"> 
+        <figcaption>tú y yo, versión peluda</figcaption>
+      </figure>
+    </div>
+
+    <section id="historia">
+      <h2>Cómo empezó este enredo</h2>
+      <ol>
+        <li><b>Una madrugada</b>Gera apareció preguntando si yo tenía novia y me pasó tu número.</li>
+        <li><b>Al otro día, 12:00 p. m. en punto</b>Entre parciales, te escribí.</li>
+        <li><b>El perro y el gato</b>Te mandé un perro de la uni, me respondiste con un gato y me contaste que tenías 7. O SEA, ¿QUIÉN TIENE 7 GATOS? Pensé que estabas loca.</li>
+        <li><b>Nuestra primera salida</b>Y desde ahí algo cambió.</li>
+        <li><b>Los días que se quedaron conmigo</b>Cuando viniste a mi casa, la salchipapa con tu mamá y tu hermana, y la fiesta de tu hermana.</li>
+        <li><b>Mi tobillo derecho</b>Me lastimé y tú te quedaste. Eso no se me olvida.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Prueba de los 7 gatos</h2>
+      <p>Toca cada gato para descubrir algo que amo de ti.</p>
+      <div id="gatos"></div>
+      <p class="nota" id="razon" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>La mujer que admiro</h2>
+      <p>Eres la mujer más capaz, fuerte y berraca que conozco. Muy independiente, amorosa y caritativa. Eres una de las mayores fuentes de ingreso de tu casa, y todo lo que haces por tu familia me hace quererte y admirarte demasiado.</p>
+      <div class="g">
+        <figure style="--r:-3deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688924533_image.png" alt="mi berraca favorita"> 
+          <figcaption>mi berraca favorita</figcaption>
+        </figure>
+        <figure style="--r:3deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688877076_image.png" alt="flores de parte del caballero"> 
+          <figcaption>flores de parte del caballero</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Nuestras cosas</h2>
+      <p>Las llamadas hasta tarde. Hablar de nosotros y de todo. Que entiendas mi humor, que intentes decir “moral de coya” y que odies la famosa “sistejopo”. Y cuando estás ocupada y aun así me llamas para tenerme cerca y acariciarme.</p>
+      <div class="g">
+        <figure style="--r:2deg">
+          <video src="C:\Users\Usuario\OneDrive\Documentos\Pedida\nuestro-video.mp4" controls playsinline loop preload="metadata"></video> 
+          <figcaption>mi lugar favorito</figcaption>
+        </figure>
+        <figure style="--r:-2deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688965783_image.png" alt="juntitos"> 
+          <figcaption>juntitos</figcaption>
+        </figure>
+        <figure style="--r:2deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688972347_image.png" alt="posando serios"> 
+          <figcaption>posando serios</figcaption>
+        </figure>
+        <figure style="--r:-3deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688978238_image.png" alt="y tu risa"> 
+          <figcaption>y tu risa</figcaption>
+        </figure>
+      </div>
+      <button onclick="document.getElementById('cancion').textContent='Shhh… la canción no está aquí. Busca la tarjeta de tus flores y escanea el código de Spotify'">Nuestra canción</button>
+      <p class="nota" id="cancion" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Sin miedo</h2>
+      <p>A los dos nos han jugado. Yo he tenido miedo de quedarme otra vez con todo el amor en las manos, y tú temes algo parecido. Pero contigo todo es diferente. No vengo a jugar contigo: te quiero demasiado.</p>
+      <p>Y sí, sueño con ese día en que vivamos juntos.</p>
+    </section>
+
+    <section>
+      <h2>Ahora sí…</h2>
+      <div class="g">
+        <figure style="--r:2deg">
+          <img style="aspect-ratio:1;object-fit:cover" src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688827891_image.png" alt="así, abrazaditos"> 
+          <figcaption>así, abrazaditos</figcaption>
+        </figure>
+      </div>
+      <button onclick="document.getElementById('final').style.display='block';ir('final')">Ver la pregunta</button>
+    </section>
+
+    <section id="final">
+      <p class="q">Sharlot, ¿quieres ser la chukinuni forever de este tilin papoi gigachat sigma estoico y criticar a quien se atraviese mientras nos comemos una salchipapa juntos?</p>
+      <h2>Para ser más exactos… ¿quieres ser mi novia?</h2>
+      <div class="g">
+        <figure style="--r:-4deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688665086_image.png" alt="con rosa y todo"> 
+          <figcaption>con rosa y todo</figcaption>
+        </figure>
+        <figure style="--r:4deg">
+          <img src="C:\Users\Usuario\OneDrive\Documentos\Pedida\1796688725350_image.png"alt="y con flores"> 
+          <figcaption>y con flores</figcaption>
+        </figure>
+      </div>
+      <button class="si" onclick="si()">Sí quiero</button>
+      <button class="si" onclick="si()">¡Obvio que sí!</button>
+      <p class="q nota" id="r" aria-live="polite"></p>
+    </section>
+
+    <p>7 y 8 de diciembre de 2026. Con todo mi amor, Alejandro.</p>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
